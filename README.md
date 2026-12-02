@@ -626,7 +626,3 @@ Pipeline, loader, and verification output is written to `data-engineering/logs/`
 - The backend secret key and database connection remain server-side; the frontend uses only the Supabase publishable key.
 - Agent SQL is restricted to a single read-only statement with an execution timeout and a maximum result limit.
 - The vector knowledge base and analytical tables expose read access through defined RLS policies; do not store private data in those tables.
-
-## License
-
-No license has been declared. Add an appropriate license before external distribution or reuse.
